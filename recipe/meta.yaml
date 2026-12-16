@@ -3,7 +3,7 @@
 
 package:
   name: r-pubmedr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8dc9be273d36e3b9723193377dcbc49334de81a1d154d4f76efaf6170de8bef4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
